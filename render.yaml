@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: syncta-backend
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: FIREBASE_API_KEY
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        value: gcgtfswq
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: ALLOWED_ORIGINS
+        value: https://lolzdao813-ui.github.io
