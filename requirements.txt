@@ -1,8 +1,7 @@
-﻿flask
+flask
 flask-cors
 requests
 pdfplumber
 python-docx
 google-genai
 python-dotenv
-gunicorn
